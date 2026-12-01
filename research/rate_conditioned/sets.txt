@@ -1,0 +1,1 @@
+old,capF,capAP,capAE,s0b_p4d256,s1_p4d256,s1_p2d256,s1_p8d256,s2_p4d256,s2_p2d256,s2_p4d256s,s3_p4d256,s3_p4d256b,s3_p2d256,ppc_s3_p4d256,nt2,s6h,dg2,dg3,dg4cfx,dg4ifx,rk

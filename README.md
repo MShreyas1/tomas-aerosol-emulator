@@ -25,7 +25,11 @@ emissions, settling and radiation belong to the host model
   cells, where it is validated (15 days: N −0.8 %, AOD +0.2 %, H2SO4 +1.4 % vs full physics).
   Not validated standalone.
 
-Details, caveats and older generations: [docs/MODELS.md](docs/MODELS.md). Training data (CESM2.2
+Details, caveats and older generations: [docs/MODELS.md](docs/MODELS.md).
+
+**Research branch:** a rate-conditioned `tomas40` emulator with a dial for each process rate (chemistry,
+nucleation, coagulation, condensation; 0.01x to 100x) that is identical to the student at normal rates:
+[research/rate_conditioned](research/rate_conditioned/README.md). Training data (CESM2.2
 WACCM-CARMA June 1991 incl. Pinatubo, SAI injection scenarios, synthetic lognormal states):
 [docs/DATA.md](docs/DATA.md).
 
